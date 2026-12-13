@@ -13,8 +13,7 @@
 
 Đột quỵ (stroke) là một trong những nguyên nhân gây tử vong và tàn phế hàng đầu trên toàn cầu với khoảng 12,2 triệu ca mắc mới và 6,5 triệu ca tử vong mỗi năm (WSO 2022); tại Việt Nam ghi nhận khoảng 200.000 ca mắc mới mỗi năm (~550 ca/ngày). Trong thực hành sàng lọc cộng đồng và tuyến y tế cơ sở, việc nhận diện sớm các cá nhân có nguy cơ cao dựa trên các chỉ số nhân trắc, tiền sử bệnh lý và sinh hóa cơ bản đóng vai trò then chốt trong dự phòng biến cố mạch máu não cấp tính.
 
-Về mặt phương pháp luận, phần lớn các nghiên cứu sử dụng Hồi quy Logistic trên dữ liệu lâm sàng hiện nay chỉ đưa biến tuổi và các yếu tố chuyển hóa (như đường huyết, tăng huyết áp) vào mô hình dưới dạng tác động tuyến tính độc lập, bỏ qua sự cộng hưởng phi tuyến theo từng giai đoạn tuổi. Bên cạnh đó, nhiều nghiên cứu gặp hiện tượng mất cân bằng dữ liệu nghiêm trọng (tỷ lệ đột quỵ chỉ chiếm ~4,87%), dễ rơi vào rò rỉ dữ liệu (data leakage) hoặc thổi phồng xác suất dự báo khi áp dụng kỹ thuật lấy mẫu quá mức (SMOTE), đồng thời thiếu công cụ lượng hóa trực quan (Toán đồ Nomogram) và đánh giá lợi ích quyết định lâm sàng (DCA).
-
+Về mặt phương pháp luận, phần lớn các nghiên cứu sử dụng Hồi quy Logistic trên dữ liệu lâm sàng hiện nay chỉ đưa biến tuổi và các yếu tố chuyển hóa (như đường huyết, tăng huyết áp) vào mô hình dưới dạng tác động tuyến tính độc lập, bỏ qua sự cộng hưởng phi tuyến theo từng giai đoạn tuổi. Bên cạnh đó, nhiều nghiên cứu gặp hiện tượng mất cân bằng dữ liệu nghiêm trọng , dễ rơi vào rò rỉ dữ liệu.
 **Các bên liên quan** (ai hưởng lợi hoặc chịu tác động)
 
 - **Bác sĩ và nhân viên y tế tuyến cơ sở:** Có thêm công cụ lượng hóa nguy cơ minh bạchdựa trên các thông tin hỏi bệnh và xét nghiệm cơ bản mà không cần hạ tầng phần mềm phức tạp hay chẩn đoán hình ảnh chuyên sâu.
