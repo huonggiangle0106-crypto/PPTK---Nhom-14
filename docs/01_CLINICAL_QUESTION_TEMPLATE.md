@@ -1,11 +1,11 @@
 # 01. Câu hỏi lâm sàng
 
-> Ví dụ đã điền: [01_CLINICAL_QUESTION_TEMPLATE.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/01_CLINICAL_QUESTION_TEMPLATE.md)
-
-| Mục đích | Chuyển vấn đề y sinh thành câu hỏi trả lời được |
+| Nội dung | Thông tin |
 |---|---|
+| Đề tài | Ứng dụng hồi quy logistic nhị phân để dự đoán nguy cơ đột quỵ dựa trên các yếu tố lâm sàng |
+| Nhóm thực hiện | Nhóm 14 |
 | Chuẩn đầu ra | CLO1 |
-| Hạn | Ý tưởng M1 (tuần 4); hoàn thiện M2 (tuần 8) |
+| Thiết kế nghiên cứu | Nghiên cứu cắt ngang, phân tích dữ liệu thứ cấp |
 
 Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 
