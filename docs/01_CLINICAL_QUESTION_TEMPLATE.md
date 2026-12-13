@@ -11,13 +11,26 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 
 ## Bối cảnh
 
-**Bối cảnh** (thực trạng y tế hoặc kỹ thuật và khoảng trống tri thức)
+Đột quỵ là một trường hợp cấp cứu y tế xảy ra khi dòng máu lên não bị gián đoạn, do tắc nghẽn hoặc xuất huyết. Sự thiếu hụt dòng máu này có thể dẫn đến chết tế bào não và các biến chứng nghiêm trọng. Đột quỵ có thể gây tử vong và cần được điều trị ngay lập tức.
 
-[ĐIỀN M1: bối cảnh]
+Các triệu chứng sau đây có thể là dấu hiệu của đột quỵ:
 
+- mất thăng bằng – chóng mặt đột ngột, mất thăng bằng hoặc phối hợp kém
+- mắt – mất thị lực đột ngột
+- mặt – chảy xệ mặt
+- cánh tay – yếu ở một hoặc cả hai cánh tay
+- Cách nói – nói ngọng hoặc nói không rõ ràng
 **Các bên liên quan** (ai hưởng lợi hoặc chịu tác động)
 
-[ĐIỀN M1: các bên liên quan]
+Hồi quy Logistic (Logistic Regression) là phương pháp thống kê chuẩn mực trong y học để phân loại nhị phân (có/không có nguy cơ đột quỵ). Tuy nhiên, mô hình cơ bản giả định mối quan hệ tuyến tính giữa biến đầu vào và đầu ra.
+## Các bên liên quan
+Bệnh nhân và nhóm người có nguy cơ cao: Được hưởng lợi trực tiếp thông qua việc phát hiện sớm nguy cơ đột quỵ để có các biện pháp can thiệp và phòng ngừa cá nhân hóa kịp thời.
+
+Bác sĩ lâm sàng và nhân viên y tế: Có thêm công cụ hỗ trợ ra quyết định y khoa với tính minh bạch cao.
+
+Nhà quản lý bệnh viện và hệ thống y tế: Giảm thiểu gánh nặng quá tải điều trị và chi phí y tế nhờ chuyển dịch từ điều trị bị động sang quản lý sức khỏe chủ động, phòng ngừa từ sớm.
+
+Kỹ sư dữ liệu y sinh / Nhà phát triển hệ thống: Có thể tích hợp mô hình vào hệ thống hồ sơ bệnh án điện tử.
 
 ## Câu hỏi
 
