@@ -7,7 +7,6 @@
 | Chuẩn đầu ra | CLO2 |
 | Hạn | M2 (tuần 8) |
 
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
 
 ## Danh mục và nguồn gốc
 
